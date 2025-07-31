@@ -3,5 +3,7 @@ __pycache__/
 .env
 logs/
 node_modules/
-email_accounts.json
+email_accounts.json/
+
+
 

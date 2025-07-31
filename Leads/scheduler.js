@@ -2,7 +2,7 @@ const schedule = require('node-schedule');
 const { exec } = require('child_process');
 
 // Schedule the job to run at 8 AM every day
-schedule.scheduleJob('38 12 * * *', function() {
+schedule.scheduleJob('38 14 * * *', function() {
   console.log('Running main.py at 8 AM...');
 
   // Execute the Python script
